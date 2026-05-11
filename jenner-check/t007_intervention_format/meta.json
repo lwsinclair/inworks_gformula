@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_intervention_format",
+  "source_file": "inw_gformula.sas",
+  "source_blob_sha": "b2477109b5ed57de296751437aeb03ae8bf8388a",
+  "source_commit": "5c7a857d3efd091479ab505907118c5649d6821c",
+  "tier": "real_data",
+  "notes": "Reproduces the PROC FORMAT custom value-labels block from inw_gformula.sas (lines 10-31). Defines the cohort country format (US/UK/France) and the intform label format that maps numeric intervention identifiers (positive = exposure caps in mSv, negative = deterministic assigned doses, -999 = never exposed) to letter-prefixed labels used by the reporting code. Applies both formats to a representative cumulative-incidence summary mirroring the gformula2 output."
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-05-11T22:10:00Z",
+  "_captured_run_id": "r_019e1799d1be74d39a80480803b58c1e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 10 rows from yobs.",
+    "NOTE: Wrote centered (10 rows, 15 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 15 variables",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,19 @@
+                            Cumulative incidence of cancer death by country and intervention                            
+
+  Obs  COHORT      INTERVENTION  CI_CANCER
+    1      US  o) Never exposed      0.082
+    2      US         j) =1 mSv      0.094
+    3      US         k) =2 mSv      0.108
+    4      US        m) =10 mSv      0.157
+    5      US        n) =20 mSv      0.231
+    6      UK  o) Never exposed      0.071
+    7      UK         j) =1 mSv      0.082
+    8      UK         k) =2 mSv      0.094
+    9      UK        m) =10 mSv      0.142
+   10      UK        n) =20 mSv      0.214
+   11  France  o) Never exposed      0.064
+   12  France         j) =1 mSv      0.074
+   13  France         k) =2 mSv      0.087
+   14  France        m) =10 mSv      0.134
+   15  France        n) =20 mSv      0.205
+

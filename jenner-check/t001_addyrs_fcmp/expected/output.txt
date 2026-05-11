@@ -1,0 +1,11 @@
+
+               The FCMP Procedure
+
+  Output Library: work.misc.addyrs
+  User-defined Function: addyrs
+
+                                             addyrs() FCMP function results                                             
+
+  Obs       START      YRS_30    YRS_30_5   YRS_45_25       YRS_0
+    1  01/01/1950  01/01/1980  07/02/1980  04/02/1995  01/01/1950
+

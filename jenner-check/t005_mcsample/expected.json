@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-05-11T22:13:00Z",
+  "_captured_run_id": "r_019e179c4a4b76e296d684ef6471c72f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SURVEYSELECT data=anfirst",
+    "NOTE: PROC SURVEYSELECT completed.",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

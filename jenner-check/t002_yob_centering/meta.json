@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_yob_centering",
+  "source_file": "MACROS.sas",
+  "source_blob_sha": "bf3d7328ea98c6a09af7073c1f314246f4241563",
+  "source_commit": "5c7a857d3efd091479ab505907118c5649d6821c",
+  "tier": "real_data",
+  "notes": "Lifts the TFTRANSFORM year-of-birth centering and indicator construction (MACROS.sas lines 222-230) plus the TVtimeTRANSFORM time-varying centering (lines 291-296). Exercises numeric arithmetic, indicator construction, FLOOR(), and downstream PROC PRINT + PROC FREQ summarization against a 10-row mock cohort spanning the YOB band cutpoints."
+}

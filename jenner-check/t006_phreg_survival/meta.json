@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_phreg_survival",
+  "source_file": "inw_survcurve.sas",
+  "source_blob_sha": "4d2eb1cf998316133993b26590e93bdd11d98149",
+  "source_commit": "5c7a857d3efd091479ab505907118c5649d6821c",
+  "tier": "real_data",
+  "notes": "Reproduces the PROC PHREG counting-process Cox fit + Breslow baseline-hazard extraction pattern from the %mksurvdata macro in inw_survcurve.sas (lines 46-50). Real script consumes the gformula2 simulation output (millions of pseudo-person-time rows from %GFORMULAsim()); this bundle substitutes 80 synthetic endpoint records with the same (agest, ageend, d_multi) shape plus two covariates so OUTPUT SURVIVAL= ATRISK= / METHOD=BRESLOW runs end-to-end. Uses the comma-separated counting-process MODEL form `(agest, ageend)*d_multi(0)`."
+}

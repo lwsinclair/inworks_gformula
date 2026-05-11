@@ -1,0 +1,19 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA anfirst
+
+
+NOTE: Wrote anfirst (50 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SURVEYSELECT data=anfirst
+
+NOTE: PROC SURVEYSELECT completed.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_cohort.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

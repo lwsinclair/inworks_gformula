@@ -1,0 +1,39 @@
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable       D_CANCER
+Distribution            binomial
+Link Function              logit
+Number of Observations        20
+
+     Analysis of Maximum Likelihood Parameter Estimates     
+
+Parameter     Estimate     Std Error  Chi-Square  Pr > ChiSq
+-----------  ---------  ------------  ----------  ----------
+(Intercept)  -254.8292  4580773.2923      0.0000      1.0000
+USA           -31.9967  1499846.3153      0.0000      1.0000
+UK             13.6906   960178.2110      0.0000      1.0000
+FEMALE          1.7920   881616.2216      0.0000      1.0000
+OUTAGE          2.2011   162025.0203      0.0000      1.0000
+DOSE_CUM        7.7994   177468.5969      0.0000      1.0000
+
+Criteria for Assessing Goodness of Fit
+
+Criterion          Value
+--------------  --------
+Deviance          0.0000
+Log Likelihood   -0.0000
+AIC              12.0000
+BIC              17.9744
+                               Cause-1 (cancer) mortality logistic — parameter estimates                                
+
+  Obs    PARAMETER         ESTIMATE              STDERR         CHISQ     PROBCHISQ              LOWERCL             UPPERCL
+    1  (Intercept)  -254.8291887554   4580773.292346528  0.0000000031  0.9999556135    -8978570.48218795    8978060.82381044
+    2  USA           -31.9967352533  1499846.3153080873  0.0000000005  0.9999829785  -2939730.7747391043  2939666.7812685976
+    3  UK             13.6905861111   960178.2110346836  0.0000000002  0.9999886235   -1881935.603041869  1881962.9842140907
+    4  FEMALE          1.7920354365   881616.2215554815             0  0.9999983782  -1727966.0022133074  1727969.5862841804
+    5  OUTAGE          2.2010833894   162025.0203301386  0.0000000002  0.9999891609   -317566.8387636822    317571.240930461
+    6  DOSE_CUM        7.7994333945   177468.5968545638  0.0000000019  0.9999649344   -347830.6504015504   347846.2492683395
+

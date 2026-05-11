@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_mcsample",
+  "source_file": "inw_gformula.sas",
+  "source_blob_sha": "b2477109b5ed57de296751437aeb03ae8bf8388a",
+  "source_commit": "5c7a857d3efd091479ab505907118c5649d6821c",
+  "tier": "real_data",
+  "notes": "Reproduces the PROC SURVEYSELECT Monte Carlo resampling pattern from inw_gformula.sas (line 204) and inw_mkpydat.sas (line 22). The real pipeline uses METHOD=URS with OUTHITS to draw bootstrap and MC samples; this bundle substitutes a generated 50-worker baseline cohort and a smaller SAMPSIZE so the URS sampling, OUTHITS flattening, and downstream PROC FREQ/MEANS summarization exercise end-to-end within the 100-observation demo cap."
+}

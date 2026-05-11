@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_addyrs_fcmp",
+  "source_file": "main.sas",
+  "source_blob_sha": "e4031a4a5b7cedbac77d20236c44dbcc4dd7ba1b",
+  "source_commit": "5c7a857d3efd091479ab505907118c5649d6821c",
+  "tier": "real_data",
+  "notes": "Extracts the addyrs() FCMP function from main.sas (lines 53-60) and exercises it with realistic g-formula date arithmetic inputs. Tests INTNX-based fractional year addition used to compute follow-up endpoints in the INWORKS pipeline."
+}

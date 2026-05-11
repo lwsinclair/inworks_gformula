@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_cohort_merge",
+  "source_file": "inw_readraw.sas",
+  "source_blob_sha": "048507c9a9e6d73a21161ba6b0f05759e1ca8ea9",
+  "source_commit": "5c7a857d3efd091479ab505907118c5649d6821c",
+  "tier": "real_data",
+  "notes": "Reproduces the inw_readraw.sas read+sort+merge pattern. The original reads three XPT exports through LIBNAME XPORT (demo / exposures / outcomes); this bundle substitutes inline DATALINES with the same column shapes (wkerid + demographic / exposure / outcome variables) so the three PROC SORT calls and the MERGE BY WKERID with IN= filter exercise end-to-end against representative INWORKS-style data."
+}

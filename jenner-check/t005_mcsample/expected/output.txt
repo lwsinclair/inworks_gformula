@@ -1,0 +1,27 @@
+
+The SURVEYSELECT Procedure
+
+Selection Method     URS
+Input Data Set       anfirst
+Number of Obs Read   50
+Sample Size          80
+Sampling Weight      0.6250
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+COHORT    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+13               25     31.25           25        31.25
+14               24     30.00           49        61.25
+5                31     38.75           80       100.00
+                                  Summary stats on MC-resampled baseline observations                                   
+
+                                                  The MEANS Procedure
+
+ Variable        N            Mean         Std Dev         Minimum         Maximum
+ -----------------------------------------------------------------------------------
+ YOB            80     1950.7750000      5.9021022     1941.0000000     1960.0000000
+ DOSE_CUM       80       15.3112500      7.2162088        0.2000000       28.2000000
+ WYR_CUM        80       20.8562500     11.2432015        0.6000000       39.4000000
+ -----------------------------------------------------------------------------------
+

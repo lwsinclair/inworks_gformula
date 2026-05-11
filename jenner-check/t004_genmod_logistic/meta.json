@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_genmod_logistic",
+  "source_file": "inw_gformula.sas",
+  "source_blob_sha": "b2477109b5ed57de296751437aeb03ae8bf8388a",
+  "source_commit": "5c7a857d3efd091479ab505907118c5649d6821c",
+  "tier": "real_data",
+  "notes": "Reproduces the PROC GENMOD logistic-regression block from the %MODELS macro in inw_gformula.sas (lines 137-160), specifically the cause-1 cancer mortality model. Real script fits against the anpy person-period table built by inw_mkpydat.sas; this bundle substitutes a 20-row mock cohort with the same column shape (cohort indicators usa/uk/frn, female, SES, outage, cumulative dose, and binary d_cancer) and a reduced predictor set so PROC GENMOD DESCENDING with binomial / logit link plus ODS OUTPUT ParameterEstimates runs end-to-end."
+}

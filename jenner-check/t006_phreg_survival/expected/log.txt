@@ -1,0 +1,26 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA sim_endpoints
+
+
+NOTE: Wrote sim_endpoints (80 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PHREG data=sim_endpoints
+
+NOTE: PROC PHREG spec written to: ./ods_output/phreg_basic.spec.json
+NOTE: PROC PHREG using Python wrapper
+NOTE: PROC PHREG OUTPUT dataset 'surv_curve' written to: ./work/surv_curve.csv
+NOTE: PROC SORT data=surv_curve
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 80 rows from surv_curve.
+NOTE: Wrote surv_jumps (28 rows, 10 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=surv_jumps
+
+NOTE: PROC PRINT completed: 20 observations printed, 10 variables

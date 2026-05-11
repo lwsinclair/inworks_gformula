@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-05-11T22:16:00Z",
+  "_captured_run_id": "r_019e17a067647313b1dab787994e3c4d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT cohort defined (4 ranges).",
+    "NOTE: FORMAT intform defined (14 ranges).",
+    "NOTE: Read 15 rows from DATALINES.",
+    "NOTE: PROC PRINT completed: 15 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-05-11T22:12:00Z",
+  "_captured_run_id": "r_019e179b861d7e52be39dc0dccbdd62e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC GENMOD data=mock_anpy",
+    "NOTE: Response Variable: D_CANCER",
+    "NOTE: Link Function: LOGIT",
+    "NOTE: PROC PRINT completed: 6 observations printed"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

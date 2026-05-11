@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-05-11T22:15:00Z",
+  "_captured_run_id": "r_019e179f92297540a3e14bdd7c6d0be5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PHREG data=sim_endpoints",
+    "NOTE: PROC PHREG OUTPUT dataset 'surv_curve' written",
+    "NOTE: PROC SORT data=surv_curve",
+    "NOTE: PROC PRINT completed: 20 observations printed"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
